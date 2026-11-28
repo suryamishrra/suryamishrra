@@ -1,22 +1,23 @@
-# Hi, I'm Surya Prakash Mishra
+# Surya Prakash Mishra
 
-I build backend APIs with Java and Spring Boot, and use Angular to turn them into applications people can use.
+**Backend & full-stack development**  
+[LinkedIn](https://www.linkedin.com/in/surya1012/)
 
-## Featured project
+I build REST APIs with Java and Spring Boot and connect them to Angular applications. My current project, TaxMate, brings together rule-based tax estimates and document review.
+
+## Selected projects
 
 ### [TaxMate](https://github.com/suryamishrra/TaxMate)
 
-A prototype for estimating Indian income tax and reviewing uploaded tax documents.
+An Indian income tax assistance prototype that supports tax estimates and review of uploaded documents.
 
-- **Backend** · Spring Boot APIs for authentication, document management, and rule-based tax estimates
-- **Frontend** · Angular dashboard for account access and tax estimates
-- **Document processing** · Python and FastAPI prototype for OCR, with extracted values flagged for review
+- Built Spring Boot APIs for authentication, document management, and rule-based tax calculations.
+- Connected an Angular dashboard to the account and tax estimate APIs.
+- Prototyped document extraction with Python and FastAPI, with extracted values flagged for review.
 
-**Stack:** Java · Spring Boot · PostgreSQL · TypeScript · Angular · Python · FastAPI
+**Stack** · Java, Spring Boot, Angular, PostgreSQL, Python, FastAPI
 
-## More projects
-
-- [TraffixAI](https://github.com/suryamishrra/TraffixAI) · Python
-- [Multi-Tenant PG & Mess Management SaaS](https://github.com/suryamishrra/Multi-Tenant_PG_Mess_Management_SaaS_Platform) · JavaScript
-
-[LinkedIn](https://www.linkedin.com/in/surya1012/)
+| Project | Focus | Language |
+| --- | --- | --- |
+| [TraffixAI](https://github.com/suryamishrra/TraffixAI) | Traffic-focused AI project | Python |
+| [PG & Mess Management SaaS](https://github.com/suryamishrra/Multi-Tenant_PG_Mess_Management_SaaS_Platform) | Multi-tenant management for paying guest accommodation and mess operations | JavaScript |
